@@ -20,7 +20,7 @@
         "exclude": [".github", "*.test.ts"]
     },
     "imports": {
-        "@cross/deepmerge": "jsr:@cross/deepmerge@^1.0.0",
+        "@cross/deepmerge": "jsr:@cross/deepmerge@^2.0.0",
         "@cross/runtime": "jsr:@cross/runtime@^1.0.0",
         "@cross/test": "jsr:@cross/test@^0.0.10",
         "@std/assert": "jsr:@std/assert@^1.0.13"
